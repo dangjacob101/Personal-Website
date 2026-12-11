@@ -10,6 +10,15 @@ Static personal website for Jacob, owned by **dangjacob101** and prepared for **
 
 No package installation or build step is required. Open `public/index.html` in a browser for a basic local preview.
 
+## Live deployment
+
+- Website: https://personal-website-7mv.pages.dev/
+- Cloudflare Pages project: `personal-website`
+- Source: `dangjacob101/Personal-Website`, branch `main`
+- Build command: `exit 0`
+- Build output directory: `public`
+- Cloudflare GitHub access is limited to this repository.
+
 ## Cloudflare Pages Git integration
 
 1. Sign in to Cloudflare and open **Workers & Pages**.
@@ -30,7 +39,7 @@ No package installation or build step is required. Open `public/index.html` in a
 
 Pushes to `main` publish the production site; other branches and pull requests can receive preview deployments. The source repository is public.
 
-Deployment is not complete until the Cloudflare project has been connected and its first deployment succeeds. This repository does not contain account credentials or API tokens.
+The first production deployment succeeded on December 10, 2026. Cloudflare deploys subsequent pushes to `main` automatically. This repository does not contain account credentials or API tokens.
 
 Cloudflare reference: https://developers.cloudflare.com/pages/framework-guides/deploy-anything/
 
