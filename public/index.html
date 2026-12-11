@@ -3,25 +3,87 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jacob's personal website. More coming soon.">
+    <meta name="description" content="Jacob's personal website — about me, research, experience, and contact.">
     <title>Personal Website</title>
-    <style>
-      :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #10131b; color: #f2f5fc; }
-      body { margin: 0; min-height: 100svh; display: grid; place-items: center; }
-      main { width: min(42rem, calc(100% - 3rem)); padding: 4rem 0; }
-      .label { color: #a5b6ff; font-size: 1rem; }
-      h1 { font-size: clamp(2.75rem, 9vw, 5rem); line-height: 1.05; letter-spacing: -.05em; margin: 1.5rem 0; }
-      p { color: #b8c1d3; font-size: 1.125rem; line-height: 1.7; }
-      a { color: #a5b6ff; text-underline-offset: .25em; }
-      a:focus-visible { outline: 2px solid currentColor; outline-offset: 6px; }
-    </style>
+    <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <main>
-      <p class="label">Jacob / Personal Website</p>
-      <h1>A space of my own.</h1>
-      <p>My personal website is taking shape. More coming soon.</p>
-      <p><a href="https://github.com/dangjacob101">Find me on GitHub</a></p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="header-inner page-width">
+        <a class="name" href="#about">Jacob Dang</a>
+        <nav aria-label="Main navigation">
+          <a href="#about">About Me</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="page-width">
+      <section id="about" aria-labelledby="about-heading">
+        <h1 id="about-heading">About Me</h1>
+        <p>Hi, I'm Jacob! I study Mathematics and Computer Science at UCLA. I'm currently conducting mechanistic interpretability research through Kairos' SPAR program. My independent research focuses on both mechanistic interpretability and AI safety.</p>
+        <p>Previously, I worked as a Software Development Engineer Intern at Amazon. I used computer vision to detect near-duplicate photos, like the handful of shots a friend takes to make sure everyone looks good in a group photo. This helped Amazon Photos prioritize uploads so customers' best shots uploaded first. Before Amazon, I worked with Omar G. Younis as a Machine Learning Researcher focused on AI safety.</p>
+        <p>If you have thoughts on my research or just want to get in touch, you can reach me at <a href="mailto:dangjacob101@gmail.com">dangjacob101@gmail.com</a></p>
+      </section>
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <div class="research-grid">
+          <article class="paper-card">
+            <a class="paper-preview" href="papers/subliminal-learning.pdf" target="_blank" rel="noopener" aria-label="Read Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation (PDF, opens in a new tab)">
+              <img src="images/papers/subliminal-learning.png" alt="First page of the Subliminal Learning paper" width="696" height="900" loading="lazy">
+            </a>
+            <h3>Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation</h3>
+            <p class="paper-authors"><strong>Jacob Dang</strong>, Brian Y. Xie, Omar G. Younis</p>
+            <p>Studying how unsafe behavioral biases transfer between AI agents through distillation, even after explicit keywords are filtered from training trajectories.</p>
+            <a class="paper-link" href="papers/subliminal-learning.pdf" target="_blank" rel="noopener" aria-label="Read More about Subliminal Learning (PDF, opens in a new tab)">Read More</a>
+          </article>
+          <article class="paper-card">
+            <a class="paper-preview" href="papers/sicd.pdf" target="_blank" rel="noopener" aria-label="Read SICD (PDF, opens in a new tab)">
+              <img src="images/papers/sicd.png" alt="First page of the SICD paper" width="696" height="900" loading="lazy">
+            </a>
+            <h3>SICD: Measuring Semantic Surrender and Epistemic Resistance Under Biomedical Interference</h3>
+            <p class="paper-authors"><strong>Jacob Dang</strong>, Patrick Mazza, Shouraya Pendgaonkar</p>
+            <p>Measuring whether language models stay anchored to clinical evidence when contradictory prompts pressure their reasoning toward an incorrect diagnosis.</p>
+            <a class="paper-link" href="papers/sicd.pdf" target="_blank" rel="noopener" aria-label="Read More about SICD (PDF, opens in a new tab)">Read More</a>
+          </article>
+          <article class="paper-card">
+            <a class="paper-preview" href="papers/trusttrajectory.pdf" target="_blank" rel="noopener" aria-label="Read TrustTrajectory (PDF, opens in a new tab)">
+              <img src="images/papers/trusttrajectory.png" alt="First page of the TrustTrajectory paper" width="696" height="900" loading="lazy">
+            </a>
+            <h3>TrustTrajectory: Measuring When LLM Agents Begin to Hallucinate in Long-Trajectory Agentic Execution</h3>
+            <p class="paper-authors">Preetam Hegde, Vincent Li, <strong>Jacob Dang</strong>, Aviv Chatterjee</p>
+            <p>Benchmarking when agents begin to hallucinate during extended booking conversations, and how reliability changes as context is truncated.</p>
+            <a class="paper-link" href="papers/trusttrajectory.pdf" target="_blank" rel="noopener" aria-label="Read More about TrustTrajectory (PDF, opens in a new tab)">Read More</a>
+          </article>
+          <article class="paper-card">
+            <a class="paper-preview" href="papers/mitr.pdf" target="_blank" rel="noopener" aria-label="Read MITR (PDF, opens in a new tab)">
+              <img src="images/papers/mitr.png" alt="First page of the MITR paper" width="696" height="900" loading="lazy">
+            </a>
+            <h3>Mutual Information Transfer Regularization for Logical Consistency: A Controlled Empirical Study</h3>
+            <p class="paper-authors">Chris Woo, Jessica Chen, <strong>Jacob Dang</strong>, Archana Vaidheeswaran</p>
+            <p>Testing whether reducing redundancy between transformer layers improves logical consistency, and comparing it with direct behavioral supervision.</p>
+            <a class="paper-link" href="papers/mitr.pdf" target="_blank" rel="noopener" aria-label="Read More about MITR (PDF, opens in a new tab)">Read More</a>
+          </article>
+        </div>
+      </section>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <p><strong>SPAR Research</strong> — Mechanistic Interpretability Research</p>
+        <p><strong>Amazon</strong> — Software Engineering</p>
+        <p><strong>UCLA</strong> — AI Security Research</p>
+        <p><strong>Algoverse</strong> — AI Safety, Medical AI Safety and Alignment, LLM Benchmark and Evals, Representation Learning</p>
+      </section>
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="contact-links">
+          <a href="mailto:dangjacob101@gmail.com">Email</a>
+          <a href="https://github.com/dangjacob101">GitHub</a>
+          <a href="https://www.linkedin.com/in/jacob-dang/">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=O05TDeQAAAAJ">Google Scholar</a>
+        </p>
+      </section>
     </main>
   </body>
 </html>
